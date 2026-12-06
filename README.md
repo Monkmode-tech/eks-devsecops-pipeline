@@ -4,7 +4,7 @@
 [![codeql](https://github.com/Monkmode-tech/eks-devsecops-pipeline/actions/workflows/codeql.yml/badge.svg)](https://github.com/Monkmode-tech/eks-devsecops-pipeline/actions/workflows/codeql.yml)
 ![Kubernetes](https://img.shields.io/badge/EKS-1.36-326CE5?logo=kubernetes)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Node%2024-3178C6?logo=typescript)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0-6DB33F?logo=springboo)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0-6DB33F?logo=springboot)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
 **Roles this project supports:** DevOps Engineer · Cloud Engineer · Security Engineer (application & supply-chain security) · Platform Engineer
