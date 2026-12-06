@@ -7,20 +7,6 @@
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0-6DB33F?logo=springboot)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**AWS services used**
-
-<table>
-  <tr>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/eks.svg" width="40" height="40" alt="EKS"><br><sub>EKS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/ecr.svg" width="40" height="40" alt="ECR"><br><sub>ECR</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/ec2.svg" width="40" height="40" alt="EC2"><br><sub>EC2</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/vpc.svg" width="40" height="40" alt="VPC"><br><sub>VPC</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/kms.svg" width="40" height="40" alt="KMS"><br><sub>KMS</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/cloudwatch.svg" width="40" height="40" alt="CloudWatch"><br><sub>CloudWatch</sub></td>
-    <td align="center" width="96"><img src="docs/assets/aws-icons/iam.svg" width="40" height="40" alt="IAM"><br><sub>IAM</sub></td>
-  </tr>
-</table>
-
 **Roles this project supports:** DevOps Engineer · Cloud Engineer · Security Engineer (application & supply-chain security) · Platform Engineer
 
 ## In plain terms (2-minute read)
