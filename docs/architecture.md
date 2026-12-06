@@ -1,5 +1,11 @@
 # Architecture
 
+![Secure delivery to Kubernetes: EKS DevSecOps pipeline architecture](images/architecture.drawio.svg)
+
+The diagram is an editable draw.io file: open `docs/images/architecture.drawio.svg` in diagrams.net or the VS Code Draw.io extension.
+
+## Detailed component view
+
 ```mermaid
 flowchart TB
     dev(["Developer"]) -- "PR" --> gh["GitHub<br/>CI gates + release"]

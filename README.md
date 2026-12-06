@@ -74,16 +74,7 @@ engineering: building security into the delivery process instead of bolting it o
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    pr["Pull request"] --> gates["CI gates<br/>gitleaks, tests, CodeQL, Trivy,<br/>SBOM, checkov, hadolint, kubeconform"]
-    gates --> main["main"]
-    main --> rel["Release: build arm64 → ECR<br/>Trivy → cosign sign + SBOM"]
-    rel --> git["Digest pinned in Git"]
-    git --> argo["Argo CD (in cluster)"]
-    argo --> adm["Admission: PSA restricted<br/>+ Kyverno signature check"]
-    adm --> app["orders-api → catalog-service<br/>default-deny NetworkPolicies"]
-```
+![Secure delivery to Kubernetes: EKS DevSecOps pipeline architecture](docs/images/architecture.drawio.svg)
 
 More: [architecture](docs/architecture.md) · [pipeline gates](docs/pipeline.md) · [supply chain](docs/supply-chain.md) · [runbook](docs/runbook.md) · [cost](docs/cost.md) · [ADRs](docs/adr)
 
