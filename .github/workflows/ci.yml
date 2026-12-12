@@ -3,7 +3,7 @@ name: ci
 # Every pull request and push to main passes these gates. No cloud
 # credentials are used; a failing gate blocks the merge.
 #
-#   secrets      gitleaks over the full history
+#   secrets      gitleaks over the commits in each push or pull request
 #   test         unit tests + TypeScript type-check + Maven verify
 #   images       build both images, Trivy (fail on fixable HIGH/CRITICAL), SBOM
 #   dockerfile   hadolint
