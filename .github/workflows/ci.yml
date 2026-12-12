@@ -87,6 +87,10 @@ jobs:
           context: services/${{ matrix.service }}
           load: true
           tags: ${{ matrix.service }}:ci
+          # Always rebuild the runtime stage and pull fresh base images, so OS
+          # security fixes (apk upgrade) are never skipped by a cached layer.
+          pull: true
+          no-cache-filters: runtime
           cache-from: type=gha,scope=${{ matrix.service }}
           cache-to: type=gha,mode=max,scope=${{ matrix.service }}
       - name: Trivy vulnerability scan

@@ -8,7 +8,7 @@ RUN mvn -B -ntp dependency:go-offline
 COPY src ./src
 RUN mvn -B -ntp package -DskipTests
 
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:21-jre-alpine AS runtime
 # Apply Alpine security fixes released after the base image was built.
 # hadolint ignore=DL3017
 RUN apk upgrade --no-cache
